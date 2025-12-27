@@ -31,3 +31,7 @@ Este arquivo serve como base analítica para acompanhar e avaliar:
 - Impacto da auto renovação no faturamento.
 - Vendas adicionais de passes (EA Play e Minecraft).
 - Consolidação em dashboards visuais para tomada de decisão.
+
+
+- LINK DO DASHBOARD: [0120950e-64c8-4092-a257-ba22ed198c69.xlsx](https://github.com/user-attachments/files/24356405/0120950e-64c8-4092-a257-ba22ed198c69.xlsx)
+
